@@ -1,12 +1,12 @@
-# Hi, I'm Ahmed 👋
+# Hi, I'm Kaoswer Ahamed 👋
 
 ### Aspiring AI/ML Engineer | Data Scientist
 
-I'm a Computer Science and Engineering enthusiast passionate about building intelligent systems, solving real-world problems with data, and exploring emerging technologies in Artificial Intelligence.
+Computer Science and Engineering student (final-year examinations completed, CGPA 3.70) passionate about building intelligent systems, solving real-world problems with data, and exploring emerging technologies in Artificial Intelligence.
 
 My primary interests include **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Generative AI, and AI Research**.
 
-I enjoy transforming theoretical concepts into practical applications, experimenting with new technologies, and continuously improving my engineering skills.
+I enjoy turning theoretical concepts into practical, deployed applications. Most of my projects below have a live demo you can try.
 
 - 🔭 Working on AI-powered applications and Computer Vision projects.
 - 🌱 Exploring LLMs, RAG, Agentic AI, Deep Learning, and advanced Machine Learning.
@@ -18,70 +18,37 @@ I enjoy transforming theoretical concepts into practical applications, experimen
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### Programming
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### AI, Machine Learning & Deep Learning
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square&logoColor=white)
-
-**Areas of Interest & Experience:**
-- Supervised and Unsupervised Machine Learning
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- Deep Learning and Neural Network Architectures
-- Model Training, Evaluation and Optimization
-- Regression and Classification
-- Feature Engineering
-- Natural Language Processing (NLP)
-- Transformers and Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Generative AI and Agentic AI
-
-### Data Science & Data Analysis
+### Data Science & Machine Learning
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square&logoColor=white)
 
-- Data Cleaning and Preprocessing
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis
-- Data Visualization
-- Predictive Modeling
-- Data Interpretation
+EDA, feature engineering, model training and evaluation, regression and classification, data cleaning, statistical analysis, and data visualization.
 
-### Computer Vision
+### Deep Learning & Computer Vision
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logoColor=white)
 
-- Image Processing
-- Object Detection
-- Human Pose Estimation
-- Real-Time Video Processing
-- Exercise and Movement Recognition
-- Computer Vision-Based Monitoring Systems
+ANN, CNN, real-time pose estimation, object detection, image processing, and real-time video monitoring systems.
 
-### Generative AI & AI Development
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+### Generative AI & NLP
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI_APIs-412991?style=flat-square&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
 
-- Large Language Models
-- Prompt Engineering
-- RAG Applications
-- Vector Databases
-- AI Agents
-- LLM-Powered Applications
-- API Integration
+LLMs, Transformers, RAG pipelines, prompt engineering, AI agents, and LLM-powered applications.
 
-### Web Development & Application Development
+### Deployment & Web
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -94,7 +61,7 @@ I enjoy transforming theoretical concepts into practical applications, experimen
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-5A45FF?style=flat-square&logoColor=white)
 
-### Tools & Development Environment
+### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
@@ -105,66 +72,51 @@ I enjoy transforming theoretical concepts into practical applications, experimen
 
 ## 🚀 Featured Projects
 
-Here are some of the projects I've worked on, covering Machine Learning, Computer Vision, Data Science, and Generative AI.
-
 ### 1. AI Real-Time Gym Coach
 **Computer Vision | Pose Estimation | AI Voice Coaching**
 
-An AI-powered exercise monitoring and coaching system that uses real-time human pose estimation to monitor exercises, count repetitions, evaluate posture, and provide voice-based feedback.
+An interactive fitness assistant that monitors exercises using real-time pose analysis, tracks movement and repetitions, checks form, and gives spoken coaching feedback during workouts.
 
 **Technologies:** Python, OpenCV, MediaPipe, Streamlit, WebRTC, SQLite, Groq LLM, gTTS.
 
-[View Repository](https://github.com/KaoswerAhamedsojeeb/AI_real_time_gym_coach)
+[🔗 Live Demo](https://ai-gym-assistant-kaoswer.streamlit.app/) · [💻 GitHub](https://github.com/KaoswerAhamedsojeeb/AI-Gym-deployment)
 
-### 2. IntelliAttend
-**AI | Face Recognition | Voice-Based Attendance**
-
-An intelligent attendance management system designed to combine facial recognition and voice-based identification with a teacher and student management interface.
-
-**Technologies:** Python, Computer Vision, Face Recognition, Streamlit.
-
-### 3. YouTube Video Analyzer
-**Generative AI | LLM | AI Agents**
-
-An AI-powered application that analyzes YouTube videos and helps users understand video content through AI-generated insights and conversational interaction.
-
-**Technologies:** Python, Streamlit, Agno, Groq, LLMs.
-
-[Live Application](https://youtube-video-analyzer-by-kaoswer.streamlit.app/)
-
-### 4. BongoGuide Bangladesh
-**Generative AI | Travel Assistant | Bangladesh**
-
-An AI-powered travel assistant concept designed to help users explore tourist destinations, discover places, and access travel-related information about Bangladesh.
-
-### 5. Apartment Rent Prediction
+### 2. House Rent Price Prediction System
 **Machine Learning | Regression | Flask**
 
-A Machine Learning project that predicts apartment rental prices using property-related features. Includes a trained predictive model and a Flask-based application.
+An XGBoost regression model that estimates apartment rental prices from property-related features, backed by exploratory data analysis and served through a Flask web application for real-time predictions.
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Flask.
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, XGBoost, Flask.
 
-### 6. Road Traffic and Accident Analysis
-**Data Science | Exploratory Data Analysis | Visualization**
+[🔗 Live Demo](https://usn-apartment-rent-prediction.onrender.com/) · [💻 GitHub](https://github.com/KaoswerAhamedsojeeb/apartment_rent_prediction_project)
 
-A data analysis project focused on exploring road traffic and accident-related patterns, identifying trends, and communicating insights through data visualization.
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn.
-
-### 7. Loan Approval Prediction
+### 3. Loan Approval Prediction System
 **Machine Learning | Classification**
 
-A predictive Machine Learning project focused on analyzing applicant information and predicting loan approval outcomes using classification techniques.
+A supervised classification workflow using KNN, Logistic Regression, and Naive Bayes, with exploratory analysis and feature engineering, evaluated on accuracy, precision, recall, and F1-score.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn.
+
+[💻 GitHub](https://github.com/KaoswerAhamedsojeeb/Machine-Learning-Based-Loan-Approval-Prediction-System)
+
+### 4. YouTube Video Analyzer
+**Generative AI | LLM | AI Agents**
+
+A Streamlit application that analyzes YouTube video content through an LLM-powered workflow and generates structured insights.
+
+**Technologies:** Python, Streamlit, Agno, Groq (Llama).
+
+[🔗 Live Demo](https://youtube-video-analyzer-by-kaoswer.streamlit.app/)
+
+### More Projects
+
+- **IntelliAttend** – AI attendance system combining face recognition and voice-based identification, with a teacher and student management interface. *(Python, Computer Vision, Streamlit)*
+- **BongoGuide Bangladesh** – AI travel assistant concept for exploring tourist destinations and travel information in Bangladesh.
+- **Road Traffic and Accident Analysis** – Exploratory data analysis and visualization of traffic and accident patterns. *(Python, Pandas, NumPy, Matplotlib, Seaborn)*
 
 ---
 
 ## 🔬 Research Interests
-
-I'm particularly interested in exploring how Artificial Intelligence can solve practical problems and contribute to academic research.
-
-My research interests include:
 
 - Computer Vision and Intelligent Surveillance
 - Human Activity Recognition
@@ -178,7 +130,7 @@ My research interests include:
 
 *An Intelligent Drowning Prevention System for Detecting Unattended Children in High-Risk Water Environments.*
 
-The research explores a Computer Vision-based approach to identifying children in high-risk water environments and detecting potentially unsafe unattended situations.
+A Computer Vision-based approach to identifying children in high-risk water environments and detecting potentially unsafe unattended situations.
 
 ---
 
@@ -186,17 +138,19 @@ The research explores a Computer Vision-based approach to identifying children i
 
 **Bachelor of Science in Computer Science and Engineering (BSc in CSE)**
 
-Institute of Science, Trade and Technology (ISTT)  
-Affiliated with National University, Bangladesh.
+Institute of Science, Trade and Technology (ISTT), affiliated with National University, Bangladesh.
 
-**Academic Session:** 2020–2021
+- Final-year examinations completed
+- **CGPA:** 3.70 / 4.00 (through 7th semester)
+- **Academic Session:** 2020–2021
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Training
 
-- AI CERTs – Prompt Engineering
+- Prime (AI/ML) Course – Apna College
 - Oracle – AI Fundamentals
+- AI CERTs – Prompt Engineering
 
 ---
 
@@ -226,13 +180,11 @@ Affiliated with National University, Bangladesh.
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with people working in Artificial Intelligence, Machine Learning, Data Science, and Computer Science research.
-
-Whether it's discussing research ideas, collaborating on projects, sharing knowledge, or exploring new opportunities, feel free to connect!
+I'm always interested in connecting with people working in Artificial Intelligence, Machine Learning, Data Science, and Computer Science research. Whether it's discussing research ideas, collaborating on projects, or exploring new opportunities, feel free to reach out.
 
 - **GitHub:** [@KaoswerAhamedsojeeb](https://github.com/KaoswerAhamedsojeeb)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
+- **LinkedIn:** [kaoswer-ahamed-120a60273](https://www.linkedin.com/in/kaoswer-ahamed-120a60273)
+- **Email:** [kaoswerahamedsojeeb75@gmail.com](mailto:kaoswerahamedsojeeb75@gmail.com)
 
 ---
 
